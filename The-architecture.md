@@ -1,0 +1,1 @@
+![](https://github.com/Robel-robel/Crunch-Time/blob/master/web-portal-architecture-diagram.pdf)
