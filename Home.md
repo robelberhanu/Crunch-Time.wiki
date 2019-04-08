@@ -4,3 +4,5 @@ This is a link to the Database design diagram
 
 This is a link to the System Architecture diagram
 [System Architecture diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/web-portal-architecture-diagram.pdf)
+
+This is a link to the Module view, logical view 
