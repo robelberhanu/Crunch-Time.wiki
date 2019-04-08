@@ -6,6 +6,9 @@ This is a link to the System Architecture diagram
 [System Architecture diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/web-portal-architecture-diagram.pdf)
 
 This is a link to the Module view, logical view 
+
 https://github.com/Robel-robel/Crunch-Time/blob/master/logicalView.png
 
 This is a link to the physical view, deployment diagram
+
+https://github.com/Robel-robel/Crunch-Time/blob/master/Physical%20View.png
