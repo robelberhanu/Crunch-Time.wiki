@@ -1,4 +1,4 @@
-
+![](https://user-images.githubusercontent.com/38796505/57013897-fb6b5200-6c0d-11e9-88ba-7b48b72b9bea.png)
 This is a link to the Database design diagram
 [Database design diagram ](https://github.com/Robel-robel/Crunch-Time/blob/master/WSDATABASE..pdf)
 
