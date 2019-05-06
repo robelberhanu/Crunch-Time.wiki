@@ -11,13 +11,13 @@
 ## The following images depict the different architecture views of the system implementation
 
 
-#### System Architecture diagram
+### System Architecture diagram
 
 
-#### Module view, 
+### Module view, 
 
 
-####Physical view, deployment diagram [
+###Physical view, deployment diagram [
 
 
-####Process view  [Activity Diagram]
+###Process view  [Activity Diagram]
