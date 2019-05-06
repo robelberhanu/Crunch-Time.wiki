@@ -4,18 +4,20 @@
 
 
 
-## The following images depict the different architecture views of the system implementation
 
 ###Data base diagram
 ![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/WSDATABASE.%20png.png?raw=true)![](https://user-images.githubusercontent.com/38796505/57013897-fb6b5200-6c0d-11e9-88ba-7b48b72b9bea.png)
 
-This is a link to the System Architecture diagram
-[System Architecture diagram]![](https://github.com/Robel-robel/Crunch-Time/blob/master/web-portal-architecture-diagram.pdf)
+## The following images depict the different architecture views of the system implementation
 
 
+#### System Architecture diagram
 
-This is a link to the Module view, logical view [Logical view]![](https://github.com/Robel-robel/Crunch-Time/blob/master/logicalView.png)
 
-This is a link to the physical view, deployment diagram [Physical view]![](https://github.com/Robel-robel/Crunch-Time/blob/master/Physical%20View.png)
+#### Module view, 
 
-This is a link to the Process view  [Activity Diagram]![](https://github.com/Robel-robel/Crunch-Time/blob/master/Activity%20Diagram.png)
+
+####Physical view, deployment diagram [
+
+
+####Process view  [Activity Diagram]
