@@ -3,6 +3,7 @@
 
 ![](https://user-images.githubusercontent.com/38796505/57013897-fb6b5200-6c0d-11e9-88ba-7b48b72b9bea.png)
 
+### Component Diagram
 ![Component Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Copy%20of%20Wits%20Sports%20component%20diagram.png)
 
 ###Data base diagram
