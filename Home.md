@@ -1,4 +1,4 @@
-![](https://user-images.githubusercontent.com/38796505/57013897-fb6b5200-6c0d-11e9-88ba-7b48b72b9bea.png)
+![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/WSDATABASE.%20png.png?raw=true)![](https://user-images.githubusercontent.com/38796505/57013897-fb6b5200-6c0d-11e9-88ba-7b48b72b9bea.png)
 
 # Together we tackle the University of Witwatersrand's tech issues. This project is a web application that will digitalize the sports administration of the university.
 
