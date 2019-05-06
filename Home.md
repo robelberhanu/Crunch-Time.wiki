@@ -6,7 +6,7 @@
 ### Component Diagram
 ![Component Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Copy%20of%20Wits%20Sports%20component%20diagram.png)
 
-###Data base diagram
+### Data base diagram
 ![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/WSDATABASE.%20png.png?raw=true)
 
 ## The following images depict the different architecture views of the system implementation
