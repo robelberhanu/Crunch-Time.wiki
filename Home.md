@@ -12,9 +12,6 @@
 ## The following images depict the different architecture views of the system implementation
 
 
-### System Architecture diagram
-
-
 ### Module view, 
 ![logical view](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/logicalView.png)
 
@@ -23,3 +20,6 @@
 
 ### Process view  [Activity Diagram]
 ![Acivity Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Activity%20Diagram.png)
+
+### Old System Architecture diagram
+![old architecture](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/web-portal-architecture-diagram.png)
