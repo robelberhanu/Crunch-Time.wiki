@@ -5,7 +5,7 @@
 
 
 ### Component Diagram
-![Component Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Wits%20Sports%20component%20diagram.png)
+![Component Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Wits%20Sports%20component%20diagram2.png)
 
 ### Data base diagram
 ![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/WSDATABASE.%20png.png?raw=true)
