@@ -20,7 +20,6 @@
 ![Deployment Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/WS%20Deployment%20Diagram.png)
 [System picture](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Physical%20View.png)
 ### Process view  [Activity Diagram]
-![Acivity Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Activity%20Diagram.png)
 
 ### Old System Architecture diagram
 ![old architecture](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/web-portal-architecture-diagram.png)
