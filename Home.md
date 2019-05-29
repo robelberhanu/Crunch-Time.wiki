@@ -16,9 +16,9 @@
 ### Module view, 
 ![logical view](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/logicalView.png)
 
-### Physical view, deployment diagram [
-![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Physical%20View.png)
+### Physical view, deployment diagram 
 
+[System picture](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Physical%20View.png)
 ### Process view  [Activity Diagram]
 ![Acivity Diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Activity%20Diagram.png)
 
