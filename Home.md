@@ -5,7 +5,7 @@
 
 
 ### Component Diagram
-![New Component diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Component%20diagram%202.png)
+![New Component diagram](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Component%20diagram%202.pdf)
 
 ### Data base diagram
 ![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/WSDATABASE.%20png.png?raw=true)
