@@ -1,1 +1,1 @@
-![](https://github.com/Robel-robel/Crunch-Time/blob/master/web-portal-architecture-diagram.pdf)
+![](https://github.com/Robel-robel/Crunch-Time/blob/master/diagrams/Component%20diagram%202.pdf)
